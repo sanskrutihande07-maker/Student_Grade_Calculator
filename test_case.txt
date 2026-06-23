@@ -1,0 +1,61 @@
+# TEST CASE 1
+
+Enter student name: sanskruti
+Enter marks (0-100): 95
+
+📊 RESULT FOR SANSKRUTI
+Marks: 95 /100
+Grade: A
+Message: Excellent! Keep shining! 🌟
+​
+
+# TEST CASE 2
+
+Enter student name: ram
+Enter marks (0-100): 85
+
+📊 RESULT FOR RAM
+Marks: 85 /100
+Grade: B
+Message: Very Good! Keep it up! 👍
+
+
+# TEST CASE 3
+
+Enter student name: sneha
+Enter marks (0-100): 75
+
+📊 RESULT FOR SNEHA
+Marks: 75 /100
+Grade: C
+Message: Good work! You can do even better! 😊
+
+
+# TEST CASE 4
+
+Enter student name: amit
+Enter marks (0-100): 65
+
+📊 RESULT FOR AMIT
+Marks: 65 /100
+Grade: D
+Message: Keep practicing and never give up! 💪
+
+# TEST CASE 5
+
+Enter student name: priya
+Enter marks (0-100): 45
+
+📊 RESULT FOR PRIYA
+Marks: 45 /100
+Grade: F
+Message: Don't worry, work harder and try again! 📚
+
+
+# TEST CASE 6
+
+Enter student name: sham
+Enter marks (0-100): 120
+Marks must be between 0 and 100.
+
+
